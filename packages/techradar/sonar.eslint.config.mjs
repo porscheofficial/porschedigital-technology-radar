@@ -49,4 +49,13 @@ export default tseslint.config(
       "sonarjs/redundant-type-aliases": "off",
     },
   },
+  {
+    files: ["scripts/recordDemo.ts"],
+    rules: {
+      // The demo recorder is not a test: wall-clock pacing is the product
+      // (a video reads as broken when scenes cut instantly), so fixed waits
+      // are intentional, not a race to synchronize away. See ADR-0010.
+      "sonarjs/no-fixed-wait-in-tests": "off",
+    },
+  },
 );

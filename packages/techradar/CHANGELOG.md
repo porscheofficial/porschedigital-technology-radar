@@ -4,6 +4,28 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.4.0](https://github.com/porscheofficial/porschedigital-technology-radar/compare/porschedigital-technology-radar-v2.3.2...porschedigital-technology-radar-v2.4.0) (2026-11-30)
+
+
+### Features
+
+* **techradar:** make date formatting locale configurable ([aaa7b5e](https://github.com/porscheofficial/porschedigital-technology-radar/commit/aaa7b5e3f9c76fff4bb3e9605251bee0e04b206e))
+
+
+### Bug Fixes
+
+* **deps:** remediate dependency advisories ([2b31ef0](https://github.com/porscheofficial/porschedigital-technology-radar/commit/2b31ef05f65b4df96b27f49b797b0be6d3660ef0))
+* **deps:** restore Node 26.6.6 type compatibility ([73ff110](https://github.com/porscheofficial/porschedigital-technology-radar/commit/73ff110defb5075e492af9a715090e587b5fe184))
+* **deps:** target nested tooltip callback suppression ([12a9839](https://github.com/porscheofficial/porschedigital-technology-radar/commit/12a9839bf669fb0203fee386e3c9a756d2edcc43))
+* **harness:** scope sonarjs no-fixed-wait rule to demo recorder ([ccf0fb5](https://github.com/porscheofficial/porschedigital-technology-radar/commit/ccf0fb5f3174746dd9f5f69e70fb2d43589f5f6d))
+* **techradar:** report missing trufflehog instead of a false positive ([fc99562](https://github.com/porscheofficial/porschedigital-technology-radar/commit/fc995626575193b6094e42e2c1263e7ab4bd250b))
+* **techradar:** share trufflehog runner and test real ENOENT result ([447da84](https://github.com/porscheofficial/porschedigital-technology-radar/commit/447da84e1b59c04b9682692b59ea0efc95df0c7e))
+
+
+### Tests
+
+* **techradar:** keep date formatting tests order agnostic ([bb8a5b1](https://github.com/porscheofficial/porschedigital-technology-radar/commit/bb8a5b1327df2b302d0cdca02bd64d379f120f05))
+
 ## [2.3.2](https://github.com/porscheofficial/porschedigital-technology-radar/compare/porschedigital-technology-radar-v2.3.1...porschedigital-technology-radar-v2.3.2) (2026-11-10)
 
 

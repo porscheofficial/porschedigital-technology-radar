@@ -57,11 +57,14 @@ the noise.
 "check:quality:sonar": "eslint --config sonar.eslint.config.mjs src scripts bin"
 ```
 
-Three rule disables in the new config, each with rationale:
+Four rule disables in the new config, each with rationale:
 
 - `sonarjs/slow-regex` — build-time on trusted markdown.
 - `sonarjs/pseudo-random` — visual blip jitter.
 - `sonarjs/redundant-type-aliases` — domain types are intentional.
+- `sonarjs/no-fixed-wait-in-tests` — scoped to
+  `packages/techradar/scripts/recordDemo.ts`, which is not a test: its
+  fixed `waitForTimeout` calls are deliberate video pacing.
 
 Real-smell triage:
 

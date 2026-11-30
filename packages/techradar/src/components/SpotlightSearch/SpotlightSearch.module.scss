@@ -12,7 +12,9 @@
   cursor: pointer;
   min-width: 0;
   flex: 0 1 240px;
-  transition: border-color 100ms ease, color 100ms ease;
+  transition:
+    border-color 100ms ease,
+    color 100ms ease;
   @include pds-text-small;
 
   &:hover {
@@ -239,7 +241,9 @@
   padding: $pds-spacing-static-small $pds-spacing-static-medium;
   cursor: pointer;
   border-left: 2px solid transparent;
-  transition: background-color 80ms ease, border-color 80ms ease;
+  transition:
+    background-color 80ms ease,
+    border-color 80ms ease;
 
   &[data-selected="true"] {
     background: color-mix(in oklch, var(--foreground) 10%, transparent);

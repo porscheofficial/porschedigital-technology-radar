@@ -25,16 +25,28 @@
   --frosted: light-dark(rgba(215, 215, 218, 0.35), rgba(64, 64, 68, 0.35));
 
   // -- Semantic notification colors ------------------------------------------
-  --notification-success: light-dark(hsl(115 77.5% 27.8%), hsl(157 84.9% 41.6%));
+  --notification-success: light-dark(
+    hsl(115 77.5% 27.8%),
+    hsl(157 84.9% 41.6%)
+  );
   --notification-warning: light-dark(hsl(28 97.7% 34.1%), hsl(28 90.2% 56.1%));
   --notification-error: light-dark(hsl(357 78% 41%), hsl(0 96.9% 62%));
   --notification-info: light-dark(hsl(228 83.2% 51%), hsl(210 100% 54.5%));
 
   // -- State colors ----------------------------------------------------------
-  --state-hover: light-dark(hsla(236, 6.4%, 51%, 0.148), hsla(240, 2.2%, 44.1%, 0.228));
-  --state-active: light-dark(hsla(236, 6.4%, 51%, 0.148), hsla(240, 2.2%, 44.1%, 0.228));
+  --state-hover: light-dark(
+    hsla(236, 6.4%, 51%, 0.148),
+    hsla(240, 2.2%, 44.1%, 0.228)
+  );
+  --state-active: light-dark(
+    hsla(236, 6.4%, 51%, 0.148),
+    hsla(240, 2.2%, 44.1%, 0.228)
+  );
   --state-focus: light-dark(#1a44ea, #1a44ea);
-  --state-disabled: light-dark(hsla(233, 6.6%, 23.9%, 0.412), hsla(240, 1.5%, 61.8%, 0.302));
+  --state-disabled: light-dark(
+    hsla(233, 6.6%, 23.9%, 0.412),
+    hsla(240, 1.5%, 61.8%, 0.302)
+  );
 
   // -- Spacing tokens as CSS vars (for JS/non-SCSS consumption) --------------
   --spacing-xs: #{$pds-spacing-fluid-x-small};
@@ -47,8 +59,7 @@
   // -- Layout tokens ----------------------------------------------------------
   --max-width: 1200px;
   --border-radius: #{$pds-border-radius-medium};
-  --font-mono:
-    ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono",
-    "Roboto Mono", "Oxygen Mono", "Ubuntu Monospace", "Source Code Pro",
-    "Fira Mono", "Droid Sans Mono", "Courier New", monospace;
+  --font-mono: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono",
+  "Roboto Mono", "Oxygen Mono", "Ubuntu Monospace", "Source Code Pro",
+  "Fira Mono", "Droid Sans Mono", "Courier New", monospace;
 }

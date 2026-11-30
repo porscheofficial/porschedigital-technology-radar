@@ -37,32 +37,56 @@ $rtk-chip-compact-min-height: 22px;
   // without performance cost). Text fg stays at full opacity so the
   // readableTextOn-precomputed contrast against the solid bg still holds.
   &[data-chip-kind="status"] {
-    background-color: color-mix(in srgb, var(--rtk-chip-status-bg) 85%, transparent);
+    background-color: color-mix(
+      in srgb,
+      var(--rtk-chip-status-bg) 85%,
+      transparent
+    );
     color: var(--rtk-chip-status-fg);
   }
 
   &[data-chip-kind="tag"] {
-    background-color: color-mix(in srgb, var(--rtk-chip-tag-bg) 85%, transparent);
+    background-color: color-mix(
+      in srgb,
+      var(--rtk-chip-tag-bg) 85%,
+      transparent
+    );
     color: var(--rtk-chip-tag-fg);
   }
 
   &[data-chip-kind="product"] {
-    background-color: color-mix(in srgb, var(--rtk-chip-product-bg) 85%, transparent);
+    background-color: color-mix(
+      in srgb,
+      var(--rtk-chip-product-bg) 85%,
+      transparent
+    );
     color: var(--rtk-chip-product-fg);
   }
 
   &[data-chip-kind="team"] {
-    background-color: color-mix(in srgb, var(--rtk-chip-team-bg) 85%, transparent);
+    background-color: color-mix(
+      in srgb,
+      var(--rtk-chip-team-bg) 85%,
+      transparent
+    );
     color: var(--rtk-chip-team-fg);
   }
 
   &[data-chip-kind="team-added"] {
-    background-color: color-mix(in srgb, var(--rtk-chip-team-added-bg) 85%, transparent);
+    background-color: color-mix(
+      in srgb,
+      var(--rtk-chip-team-added-bg) 85%,
+      transparent
+    );
     color: var(--rtk-chip-team-added-fg);
   }
 
   &[data-chip-kind="team-removed"] {
-    background-color: color-mix(in srgb, var(--rtk-chip-team-removed-bg) 85%, transparent);
+    background-color: color-mix(
+      in srgb,
+      var(--rtk-chip-team-removed-bg) 85%,
+      transparent
+    );
     color: var(--rtk-chip-team-removed-fg);
   }
 }

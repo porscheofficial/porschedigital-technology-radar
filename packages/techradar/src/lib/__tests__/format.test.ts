@@ -55,10 +55,9 @@ describe("formatTitle", () => {
 });
 
 describe("formatRelease", () => {
-  vi.spyOn(config, "locale", "get")
-    .mockReturnValueOnce("en-US")
-    .mockReturnValueOnce("en-US")
-    .mockReturnValueOnce("de-DE");
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
 
   it("formats as long month + full year", () => {
     const result = formatRelease("2024-03");
@@ -73,15 +72,16 @@ describe("formatRelease", () => {
   });
 
   it("handles locale changes", () => {
+    vi.spyOn(config, "locale", "get").mockReturnValueOnce("de-DE");
     const result = formatRelease("2024-03");
     expect(result).toContain("März");
   });
 });
 
 describe("formatReleaseShort", () => {
-  vi.spyOn(config, "locale", "get")
-    .mockReturnValueOnce("en-US")
-    .mockReturnValueOnce("de-DE");
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
 
   it("formats as short month + full year", () => {
     const result = formatReleaseShort("2024-03");
@@ -90,15 +90,16 @@ describe("formatReleaseShort", () => {
   });
 
   it("handles locale changes", () => {
+    vi.spyOn(config, "locale", "get").mockReturnValueOnce("de-DE");
     const result = formatReleaseShort("2024-03");
     expect(result).toContain("März");
   });
 });
 
 describe("formatReleaseCompact", () => {
-  vi.spyOn(config, "locale", "get")
-    .mockReturnValueOnce("en-US")
-    .mockReturnValueOnce("de-DE");
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
 
   it("formats as short month + 2-digit year", () => {
     const result = formatReleaseCompact("2024-03");
@@ -108,6 +109,7 @@ describe("formatReleaseCompact", () => {
   });
 
   it("handles locale changes", () => {
+    vi.spyOn(config, "locale", "get").mockReturnValueOnce("de-DE");
     const result = formatReleaseCompact("2024-03");
     expect(result).toContain("März");
   });
